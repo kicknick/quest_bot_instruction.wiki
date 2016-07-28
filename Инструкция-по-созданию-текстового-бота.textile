@@ -1,7 +1,7 @@
 Текстовый бот это - последовательность глав переход между которыми совершается пользователем при введении требуемого сообщения.
 
 
-1. Заполнить excel таблицу по следующему шаблону: **id, text, message_id, message, pic, post_message**
+1. Заполнить excel таблицу по следующему шаблону: **id, text, go_to_id, message**
 Где 
 id - идентификатор главы
 text - текст главы
@@ -14,3 +14,9 @@ message - сообщение которое вводит пользовател�
 _123456789:AAGkEDNNPDiAnjCXAbUQZEUiCXzViv4DROM_
 
 3. Отправить мне excel таблицу, и токен своего бота. Как только я запущу вашего бота, он уведомит вас об этом :) 
+
+Как выглядит бот:
+@quest_test_bot
+
+Таблица для него:
+https://docs.google.com/spreadsheets/d/176L7LwM1P1vMQnswHDoF32pE8uHk6_AZjj8EbZqLQlg/edit?usp=sharing
