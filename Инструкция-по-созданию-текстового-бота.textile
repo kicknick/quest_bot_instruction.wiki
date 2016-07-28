@@ -16,7 +16,8 @@ _123456789:AAGkEDNNPDiAnjCXAbUQZEUiCXzViv4DROM_
 3. Отправить мне excel таблицу, и токен своего бота. Как только я запущу вашего бота, он уведомит вас об этом :) 
 
 Как выглядит бот:
-@quest_test_bot
+[@quest_test_bot](https://telegram.me/quest_test_bot)telegram.me/quest_test_bot
 
 Таблица для него:
+
 https://docs.google.com/spreadsheets/d/176L7LwM1P1vMQnswHDoF32pE8uHk6_AZjj8EbZqLQlg/edit?usp=sharing
